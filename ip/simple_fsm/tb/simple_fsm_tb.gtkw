@@ -1,0 +1,28 @@
+[*]
+[*] GTKWave Analyzer v3.3.125 (w)1999-2025 BSI
+[*] Mon Jul  6 09:15:32 2026
+[*]
+[dumpfile] "/lorgebutsmol/Projects/VHDL/vunit_out/test_output/lib.simple_fsm_tb.simple_aee49703ea11d1ee9e9aa238ae369683cdf94935/ghdl/wave.ghw"
+[dumpfile_mtime] "Mon Jul  6 09:15:31 2026"
+[dumpfile_size] 1569
+[savefile] "/lorgebutsmol/Projects/VHDL/ip/simple_fsm/tb/simple_fsm_tb.gtkw"
+[timestart] 0
+[size] 1000 600
+[pos] -1 -1
+*-24.600000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] top.
+[treeopen] top.simple_fsm_tb.
+[sst_width] 224
+[signals_width] 134
+[sst_expanded] 1
+[sst_vpaned_height] 155
+@200
+-SSM
+@420
+top.simple_fsm_tb.dut.current_state
+@28
+top.simple_fsm_tb.dut.rst
+@29
+top.simple_fsm_tb.dut.clk
+[pattern_trace] 1
+[pattern_trace] 0
